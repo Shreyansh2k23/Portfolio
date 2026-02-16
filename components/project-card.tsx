@@ -15,6 +15,7 @@ interface ProjectProps {
     image: string
     tags: string[]
     link: string
+    github: string
     category: string
   }
 }
@@ -88,12 +89,22 @@ export default function ProjectCard({ project }: ProjectProps) {
             ))}
           </div>
 
-          <a
-            href={project.link}
-            className="inline-flex items-center text-sm font-medium text-purple-400 hover:text-pink-400 transition-colors"
-          >
-            View Project <ArrowUpRight size={16} className="ml-1" />
-          </a>
+          <div className="flex gap-4">
+            <a
+              href={project.github}
+              className="inline-flex items-center text-sm font-medium text-purple-400 hover:text-pink-400 transition-colors"
+            >
+              View GitHub <ArrowUpRight size={16} className="ml-1" />
+            </a>
+
+            <a
+              href={project.link}
+              className="inline-flex items-center text-sm font-medium text-purple-400 hover:text-pink-400 transition-colors"
+            >
+              View Project <ArrowUpRight size={16} className="ml-1" />
+            </a>
+          </div>
+
         </div>
 
         {/* Gradient border effect on hover */}

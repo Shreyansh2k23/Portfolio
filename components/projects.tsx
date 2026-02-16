@@ -4,6 +4,8 @@ import { useState, useRef } from "react"
 import { motion, useInView } from "framer-motion"
 import ProjectCard from "./project-card"
 import AnimatedText from "./animated-text"
+import { link } from "fs"
+import { GitBranch, Github } from "lucide-react"
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState("all")
@@ -17,46 +19,51 @@ export default function Projects() {
       description:
         "A modern e-commerce platform with real-time inventory, payment processing, and user authentication.",
       image: "/pharmacarePic.PNG",
-      tags: ["React", "Node.js", "MongoDB", "Stripe"],
-      link: "https://github.com/Shreyansh2k23/Pharma-Care-",
-      category: "fullstack",
+      tags: ["HTML", "CSS", "BootStrap", "JavaScript", "Firebase"],
+      github: "https://github.com/Shreyansh2k23/Pharma-Care-",
+      link: "https://shreyansh-pharmacare.netlify.app/",
+      category: "web development",
     },
     {
       id: 2,
       title: "Get Connects",
       description: "A real-time Chat application that uses to chat between two person with media sharing.",
       image: "/get-Connects.PNG",
-      tags: ["Next.js", "MongoDB", "TailwindCSS", "TypeScript"],
-      link: "https://github.com/Shreyansh2k23/chat-app",
+      tags: ["React.js", "MongoDB", "DaisyUI", "JavaScript", "Socket.IO"],
+      github: "https://github.com/Shreyansh2k23/chat-app",
+      link: "https://chat-app-three-eosin.vercel.app/",
       category: "mern",
     },
     {
       id: 3,
-      title: "Post Content Analyzer",
+      title: "Social Media Post Content Analyzer",
       description: "An application that analyzes social media posts and suggests engagement improvements.",
       image: "/Postsocialpic.PNG",
-      tags: ["Three.js", "React", "Flask", "GSAP"],
-      link: "https://github.com/Shreyansh2k23/Content-Analyzer",
+      tags: ["Three.js", "Python", "Flask", "GSAP", "Gemini API"],
+      github: "https://github.com/Shreyansh2k23/Content-Analyzer",
+      link: "https://content-analyzer-woad.vercel.app/",
       category: "UI/UX"
     },
-    // {
-    //   id: 4,
-    //   title: "Finance Dashboard",
-    //   description: "Comprehensive financial dashboard with data visualization, analytics, and reporting features.",
-    //   image: "/placeholder.svg?height=600&width=800",
-    //   tags: ["React", "D3.js", "Firebase", "Redux"],
-    //   link: "#",
-    //   category: "fullstack",
-    // },
-    // {
-    //   id: 5,
-    //   title: "Social Media App",
-    //   description: "Feature-rich social media application with real-time messaging, posts, and user interactions.",
-    //   image: "/placeholder.svg?height=600&width=800",
-    //   tags: ["React Native", "Firebase", "Redux", "Node.js"],
-    //   link: "#",
-    //   category: "mobile",
-    // },
+    {
+      id: 4,
+      title: "College Alumni Connects",
+      description: "A platform for college alumni to connect, network, and stay updated with campus events.",
+      image: "/collegeconnects.png",
+      tags: ["React.js", "MongoDB", "Tailwind CSS", "DaisyUI", "Socket.IO", "Redux", "Crypto.js"],
+      github: "https://github.com/Shreyansh2k23/AlumniConnects",
+      link: "https://alumni-connects-five.vercel.app/",
+      category: "fullstack",
+    },
+    {
+      id: 5,
+      title: "Smart Bookmarked App",
+      description: "Feature-rich social media application with real-time messaging, posts, and user interactions.",
+      image: "/smartbookmarked.png",
+      tags: ["Next.js", "Supabase", "Tailwind CSS", "TypeScript", "Google OAuth"],
+      github: "https://github.com/Shreyansh2k23/Smart-Bookmarked-App",
+      link: "https://smart-bookmarked-app.vercel.app/",
+      category: "mobile/web development",
+    },
     // {
     //   id: 6,
     //   title: "3D Portfolio Website",
@@ -76,6 +83,7 @@ export default function Projects() {
     { name: "Full Stack", value: "fullstack" },
     { name: "MERN", value: "mern" },
     { name: "UI/UX", value: "UI/UX" },
+    { name: "Web Development", value: "web development" },
     // { name: "Mobile", value: "mobile" },
   ]
 
