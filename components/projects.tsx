@@ -64,15 +64,15 @@ export default function Projects() {
       link: "https://smart-bookmarked-app.vercel.app/",
       category: "mobile/web development",
     },
-    // {
-    //   id: 6,
-    //   title: "3D Portfolio Website",
-    //   description: "Creative portfolio website featuring 3D elements, animations, and interactive components.",
-    //   image: "/placeholder.svg?height=600&width=800",
-    //   tags: ["Three.js", "GSAP", "React", "Framer Motion"],
-    //   link: "#",
-    //   category: "3d",
-    // },
+    {
+      id: 6,
+      title: "3D Portfolio Website",
+      description: "Creative portfolio website featuring 3D elements, animations, and interactive components.",
+      image: "/placeholder.svg?height=600&width=800",
+      tags: ["Three.js", "GSAP", "React", "Framer Motion"],
+      link: "#",
+      category: "3d",
+    },
   ]
 
   const filteredProjects =
