@@ -129,6 +129,9 @@ export default function Skills() {
             "Git",
             "Github",
             "Figma",
+            "AWS",
+            "GCP",
+            "TCP/IP"
           ].map((tech, index) => (
             <div
               key={index}
